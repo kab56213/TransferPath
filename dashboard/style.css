@@ -1,0 +1,318 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #d6d2ca;
+    color: #111;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 14px;
+}
+
+header {
+    background: #0c2d78;
+    color: white;
+    padding: 18px 25px;
+    border-bottom: 4px solid #777;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+header p {
+    margin: 5px 0 0;
+    font-weight: bold;
+}
+
+main {
+    width: 900px;
+    max-width: calc(100% - 30px);
+    margin: 25px auto;
+}
+
+section {
+    margin-bottom: 22px;
+}
+
+#welcome,
+#modes,
+#features,
+.tool-window {
+    background: #eeeada;
+    border: 2px solid #666;
+    padding: 16px;
+    box-shadow:
+        inset 1px 1px white,
+        inset -1px -1px #999;
+}
+
+h2 {
+    margin-top: 0;
+    background: #0c2d78;
+    color: white;
+    padding: 8px 10px;
+    font-size: 18px;
+}
+
+h3 {
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+
+.mode-card {
+    background: #f7f7f7;
+    border: 2px solid #777;
+    padding: 14px;
+    margin: 12px 0;
+    box-shadow:
+        inset 1px 1px white,
+        inset -1px -1px #aaa;
+}
+
+.mode-card h3 {
+    margin-top: 0;
+    background: #d8d5ce;
+    border-bottom: 1px solid #888;
+    padding: 6px;
+}
+
+button {
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 8px 14px;
+    margin-top: 10px;
+    margin-right: 8px;
+
+    background: #dedbd3;
+    color: #111;
+
+    border-top: 2px solid white;
+    border-left: 2px solid white;
+    border-right: 2px solid #555;
+    border-bottom: 2px solid #555;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ece9df;
+}
+
+button:active {
+    border-top: 2px solid #555;
+    border-left: 2px solid #555;
+    border-right: 2px solid white;
+    border-bottom: 2px solid white;
+}
+
+.primary-button {
+    background: #0c2d78;
+    color: white;
+    border-top: 2px solid #5275c4;
+    border-left: 2px solid #5275c4;
+    border-right: 2px solid #03133d;
+    border-bottom: 2px solid #03133d;
+}
+
+.primary-button:hover {
+    background: #173d8f;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    border-bottom: 1px solid #555;
+    padding-bottom: 3px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 14px;
+    padding: 8px;
+
+    background: white;
+    color: #111;
+
+    border-top: 2px solid #555;
+    border-left: 2px solid #555;
+    border-right: 2px solid white;
+    border-bottom: 2px solid white;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #0c2d78;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 85px;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 14px;
+    margin: 15px 0 20px;
+    padding: 12px;
+    background: #d8d5ce;
+    border: 2px inset #aaa;
+}
+
+.course-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px;
+    background: #f7f7f7;
+    border: 1px solid #999;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.course-option:hover {
+    background: white;
+}
+
+.course-option input {
+    width: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.result-card {
+    background: #f7f7f7;
+    border: 2px solid #777;
+    padding: 14px;
+    margin-bottom: 15px;
+    box-shadow:
+        inset 1px 1px white,
+        inset -1px -1px #aaa;
+}
+
+.result-card h3 {
+    margin-top: 0;
+    background: #d8d5ce;
+    border-bottom: 1px solid #888;
+    padding: 6px;
+}
+
+.result-card p {
+    margin: 7px 0;
+}
+
+.result-section {
+    margin-top: 12px;
+    padding: 10px;
+    background: #eeeada;
+    border: 1px solid #999;
+}
+
+.result-section h4 {
+    margin: 0 0 8px;
+    color: #0c2d78;
+}
+
+.readiness-box {
+    margin-top: 12px;
+    padding: 10px;
+    border: 2px inset #aaa;
+    background: white;
+}
+
+.status-complete {
+    font-weight: bold;
+}
+
+.status-planned {
+    font-weight: bold;
+}
+
+.status-missing {
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
+}
+
+.loading-card {
+    background: #f7f7f7;
+    border: 2px solid #777;
+    padding: 15px;
+    font-weight: bold;
+}
+
+ul {
+    line-height: 1.7;
+}
+
+footer {
+    width: 900px;
+    max-width: calc(100% - 30px);
+    margin: 20px auto;
+    padding: 12px;
+
+    background: #c7c3bb;
+    border-top: 2px solid #777;
+
+    text-align: center;
+    font-size: 12px;
+}
+
+footer p {
+    margin: 4px 0;
+}
+
+@media (max-width: 700px) {
+
+    main {
+        width: calc(100% - 20px);
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        width: calc(100% - 20px);
+    }
+}
+/* Portfolio presentation: retain the original structure with a cleaner visual system. */
+body { background: #f1f5f9; color: #18263b; font-family: system-ui, sans-serif; line-height: 1.5; }
+header { background: #142d58; border: 0; padding: 28px max(20px, calc((100% - 900px)/2)); }
+#welcome, #modes, #features, .tool-window, .result-card, .mode-card { background: white; border: 1px solid #d7e0eb; border-radius: 12px; box-shadow: 0 3px 12px #142d580a; padding: 20px; }
+h2 { background: transparent; color: #142d58; padding: 0; font-size: 21px; }
+.mode-card h3, .result-card h3 { background: transparent; color: #142d58; border: 0; padding: 0; }
+button, .primary-button { border: 1px solid #c4d0df; border-radius: 7px; font-family: inherit; padding: 10px 16px; }
+.primary-button, #decisionButton, #targetButton { background: #18478b; color: white; border-color: #18478b; }
+input, select, textarea { border: 1px solid #b8c6d7; border-radius: 6px; font-family: inherit; }
+.form-group label { border: 0; }
+.result-section, .readiness-box, .loading-card { background: #f7f9fc; border: 1px solid #d7e0eb; border-radius: 8px; padding: 14px; }
+.course-status-row { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 12px; margin: 8px 0; }
+footer { background: transparent; border: 0; color: #52647a; }
+@media (max-width: 550px) { .course-status-row { grid-template-columns: 1fr; gap: 3px; } }
