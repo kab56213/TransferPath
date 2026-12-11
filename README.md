@@ -9,6 +9,8 @@
 ![Render](https://img.shields.io/badge/Render-Deployed-success?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Functional%20MVP-success?style=flat-square)
 
+[![Tests](https://github.com/kab56213/TransferPath/actions/workflows/tests.yml/badge.svg)](https://github.com/kab56213/TransferPath/actions/workflows/tests.yml)
+
 ## Overview
 
 TransferPath is a full-stack, data-driven university transfer planning and decision-support platform designed to help community college students explore, evaluate, and compare four-year university transfer opportunities.
@@ -88,21 +90,9 @@ The system calculates completed readiness and the percentage of modeled requirem
 - Applies a transparent weighted ranking algorithm.
 - Returns structured results through REST API endpoints.
 
-## Application Preview
+## Try it yourself
 
-### Decision Mode
-
-Students enter their preferences and receive ranked institutional recommendations using live education data.
-
-![TransferPath Decision Mode](screenshots/decision-mode.png)
-
-### Target Mode
-
-Students compare selected universities and review institutional costs, outcomes, and provisional academic readiness.
-
-![TransferPath Target Mode](screenshots/target-mode.png)
-
-The screenshots illustrate example student profiles and do not represent official admission decisions.
+Open the [live demo](https://transferpath.onrender.com), choose Decision Mode, and try Virginia, public universities, and a $25,000 annual budget. In Target Mode, compare Cornell University, University of Virginia, and Virginia Tech. Readiness results describe modeled coursework only.
 
 ## System Architecture
 
@@ -286,10 +276,6 @@ TransferPath/
 │   └── test_core.py
 │
 ├── examples/
-│
-├── screenshots/
-│   ├── decision-mode.png
-│   └── target-mode.png
 │
 ├── app.py
 ├── requirements.txt
