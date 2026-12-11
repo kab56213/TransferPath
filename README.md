@@ -45,7 +45,7 @@ Copy `.env.example` to `.env`, then fill in your own API key. Never commit `.env
 python app.py
 ```
 
-Open [http://127.0.0.1:5000](https://transferpath.onrender.com) in a browser.
+Open [(https://transferpath.onrender.com)](https://transferpath.onrender.com/?utm_source=chatgpt.com) in a browser.
 
 ## Ranking methodology
 
